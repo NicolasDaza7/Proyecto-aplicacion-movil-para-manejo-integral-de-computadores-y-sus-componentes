@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardViewComponents"
+    android:layout_margin="12dp"
+    app:cardBackgroundColor="#8A1E70"
+    app:cardCornerRadius="35dp"
+    android:padding="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:id="@+id/idImageComponent"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/outline_contacts_product_24"/>
+
+        <TextView
+            android:id="@+id/idComponentType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tipo"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/idImageComponent"
+            android:layout_alignParentTop="true"/>
+
+        <TextView
+            android:id="@+id/idComponentManufacturer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fabricante"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/idImageComponent"
+            android:layout_below="@id/idComponentType"/>
+
+        <TextView
+            android:id="@+id/idComponentCapacity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Capacidad"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/idImageComponent"
+            android:layout_below="@id/idComponentManufacturer"/>
+
+        <TextView
+            android:id="@+id/idComponentPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/idImageComponent"
+            android:layout_below="@id/idComponentCapacity"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonUpdateComponent"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            android:text="Actualizar"
+            android:layout_below="@id/idComponentPrice"
+            android:layout_toEndOf="@id/idImageComponent"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="10dp"
+            android:textColor="#8A1E70"
+            android:backgroundTint="@color/white"
+            />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonDeleteComponent"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            android:text="Eliminar"
+            android:layout_below="@id/idComponentPrice"
+            android:layout_toEndOf="@id/buttonUpdateComponent"
+            android:layout_marginTop="15dp"
+            android:textColor="#8A1E70"
+            android:backgroundTint="@color/white"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

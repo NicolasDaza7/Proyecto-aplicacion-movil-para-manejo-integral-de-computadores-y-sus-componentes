@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">CompanyApp</string>
+    <string name="app_title">CompanyApp</string>
+    <string name="app_title_form_users">Gestión de Usuarios</string>
+    <string name="hint_userName">Usuario</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_username">Nombre de usuario</string>
+    <string name="text_button">Aceptar</string>
+    <string name="text_button_back">Volver</string>
+    <string name="text_forgot_password">¿Olvidaste tu contraseña?</string>
+
+    <!-- Textos para formularios -->
+    <string name="hint_computer_code">Código del computador</string>
+    <string name="hint_ram">RAM (GB)</string>
+    <string name="hint_storage">Almacenamiento (GB)</string>
+    <string name="hint_price">Precio</string>
+
+    <!-- Mensajes de confirmación -->
+    <string name="confirm_delete_user">¿Estás seguro de que quieres eliminar este usuario?</string>
+    <string name="confirm_delete_computer">¿Estás seguro de que quieres eliminar este computador y todos sus componentes?</string>
+    <string name="confirm_delete_component">¿Estás seguro de que quieres eliminar este componente?</string>
+
+    <!-- Textos para botones -->
+    <string name="button_update">Actualizar</string>
+    <string name="button_delete">Eliminar</string>
+    <string name="button_view_components">Ver Componentes</string>
+    <string name="button_add_component">Agregar</string>
+
+    <!-- Títulos de actividades -->
+    <string name="title_users_management">Manejo de Usuarios</string>
+    <string name="title_computers_management">Manejo de Computadores</string>
+    <string name="title_components_management">Componentes del Computador</string>
+    <string name="title_select_computer">Seleccionar Computador</string>
+    <string name="title_developer_info">Información del Desarrollador</string>
+</resources>

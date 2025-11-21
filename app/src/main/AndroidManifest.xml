@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AplicationCompanyApp"
+        tools:targetApi="31">
+        <activity
+            android:name=".developer.ui.Activity_Developer_Info"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.ui.Activity_Introduction"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".login.ui.Activity_Login" />
+        <activity android:name=".dashboard.ui.Activity_Dash_Board" />
+        <activity android:name=".user.ui.Activity_Show_User" />
+        <activity android:name=".user.ui.Activity_form_user" />
+        <activity android:name=".user.ui.Activity_card_user" /> <!-- Nuevas actividades para computadores -->
+        <activity android:name=".computer.ui.Activity_Show_Computer" />
+        <activity android:name=".computer.ui.Activity_Form_Computer" /> <!-- Nuevas actividades para componentes -->
+        <activity android:name=".component.ui.Activity_Form_Component" />
+        <activity android:name=".component.ui.Activity_Select_Computer_For_Components" />
+        <activity android:name=".component.ui.Activity_Show_Components" />
+    </application>
+
+</manifest>
